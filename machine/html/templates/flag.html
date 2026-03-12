@@ -1,0 +1,27 @@
+<div style="padding: 20px; border: 1px solid #30363d; background: #161b22; border-radius: 8px; text-align: center; margin-top: 20px;">
+    <h3 style="color: #58a6ff; margin-top: 0;">🔒 Archivo de Configuración Seguro</h3>
+    <p style="color: #8b949e;">La siguiente cadena está protegida con AES-256-CBC:</p>
+    
+    <div style="background: #0d1117; padding: 15px; border-radius: 4px; border: 1px solid #30363d; word-break: break-all; margin-bottom: 20px;">
+        <code style="color: #ff7b72; font-weight: bold; font-family: monospace;">CIPHER_TEXT_HERE</code>
+    </div>
+
+    <button onclick="togglePista()" style="background: #21262d; color: #c9d1d9; border: 1px solid #30363d; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-size: 0.9em;">
+        🔍 Mostrar Pista
+    </button>
+
+    <div id="pistaBox" style="display: none; margin-top: 15px; padding: 10px; border-left: 4px solid #f2cc60; background: rgba(242, 204, 96, 0.1); color: #e3b341; font-style: italic;">
+        Pista: La clave es el nombre del curso en minúsculas.
+    </div>
+</div>
+
+<script>
+function togglePista() {
+    var x = document.getElementById("pistaBox");
+    if (x.style.display === "none") {
+        x.style.display = "block";
+    } else {
+        x.style.display = "none";
+    }
+}
+</script>

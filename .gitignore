@@ -1,0 +1,10 @@
+# Ignorar archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar archivos generados localmente o logs
+*.log
+/machine/html/templates/flag.html.enc
+
+# (Opcional) Ignorar la carpeta solution si no quieres que los alumnos la vean por error
+# /solution/

@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  ctf-ssi-machine:
+    build: ./machine
+    container_name: ctf_hugo_machine
+    ports:
+      - "8080:80"
+    restart: unless-stopped
